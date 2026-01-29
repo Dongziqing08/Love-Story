@@ -1,0 +1,7 @@
+{
+  "description": "A romantic couple's diary with shared event cards, photo storage, and AI captions.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "name": "Love Story"
+}
